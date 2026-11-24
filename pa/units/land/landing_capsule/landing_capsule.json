@@ -101,7 +101,7 @@
         "UNITTYPE_Custom58",
         "UNITTYPE_Structure",
         "UNITTYPE_EnergyProduction",
-        "UNITTYPE_Basic",
+        "UNITTYPE_Advanced",
         "UNITTYPE_Economy",
         "UNITTYPE_NoBuild"
     ],

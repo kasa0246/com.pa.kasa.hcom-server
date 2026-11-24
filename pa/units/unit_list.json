@@ -1,8 +1,5 @@
 {
     "units": [
-        "/pa/units/land/metal_extractor/metal_depo.json",
-        "/pa/units/land/metal_extractor/metal_extractor_off.json",
-        "/pa/units/land/metal_extractor/metal_extractor_off_base.json",
         "/pa/units/land/energy_plant/energy.json",
         "/pa/units/land/energy_plant_adv/energy_adv.json",
         "/pa/units/land/energy_plant_adv/energy_adv_2.json",
@@ -332,7 +329,7 @@
         "/pa/units/sea/frigate/frigate.json",
         "/pa/units/paeiou/dolfin/dolfin.json",
         "/pa/units/sea/missile_ship/missile_ship.json",
-        "/pa/units/addon/naval_anti_orbital_ship/basic_missile_ship.json",
+        "/pa/units/addon/naval_anti_orbital_ship/naval_anti_orbital.json",
         "/pa/units/sea/naval_factory/naval_factory.json",
         "/pa/units/sea/naval_factory_adv/naval_factory_adv.json",
         "/pa/units/sea/nuclear_sub/nuclear_sub.json",

@@ -71,8 +71,8 @@
     "model": {
         "filename": "/pa/units/orbital/orbital_fighter/orbital_fighter_small.papa",
         "animations": {
-            "deploy": "/pa/units/orbital/orbital_fighter/orbital_fighter_anim_deployX.papa",
-            "closed": "/pa/units/orbital/orbital_fighter/orbital_fighter_anim_closedX.papa"
+            "deploy": "/pa/units/orbital/orbital_fighter/orbital_fighter_anim_deploy_small.papa",
+            "closed": "/pa/units/orbital/orbital_fighter/orbital_fighter_anim_closed_small.papa"
         },
         "animtree": "/pa/anim/anim_trees/orbital_fighter_anim_tree.json"
     },
