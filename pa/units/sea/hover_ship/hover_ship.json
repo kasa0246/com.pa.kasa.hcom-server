@@ -39,7 +39,7 @@
   },
   "recon": {
     "observable": {
-      "layer": "underwater",
+      "layer": "surface_and_air",
       "ignore_radar": true
     },
     "observer": {
