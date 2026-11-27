@@ -1,9 +1,9 @@
 {
     "base_spec": "/pa/units/land/base_structure/base_structure.json",
     "unit_name": "Landing Capsule",
-    "si_name":"landing_capsule",
+    "si_name": "landing_capsule",
     "display_name": "!LOC:Landing Capsule",
-    "description": "!LOC:Landing Craft - Contains staring resources. Converts metal to energy at 1/1250 ratio. Consumes 3 M/s (on average and at 100% efficiency) to produce 3750 E/s.",
+    "description": "!LOC:Landing Craft - Contains starting resources. Converts metal to energy at 1/1250 ratio. Consumes 3 M/s (on average and at 100% efficiency) to produce 3750 E/s.",
     "max_health": 5000,
     "build_metal_cost": 2500,
     "armor_type": "AT_Structure",
@@ -144,6 +144,13 @@
         }
     ],
     "tools": [
+        {
+            "spec_id": "/pa/units/land/landing_capsule/sm_spawn_tool_weapon.json",
+            "aim_bone": "bone_root",
+            "muzzle_bone":"bone_root",
+            "secondary_weapon": true,
+            "show_range": false
+        },
         {
             "spec_id": "/pa/units/land/energy_plant_adv/energy_plant_adv_build_arm.json",
             "aim_bone": "bone_root"

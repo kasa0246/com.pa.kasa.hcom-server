@@ -135,12 +135,20 @@
             "show_range": false
         },
         {
-            "spec_id": "/pa/tools/uber_cannon/uber_cannon.json",
+            "spec_id": "/pa/units/commanders/base_commander/uber_tool_weapon.json",
+            "aim_bone": "bone_turret",
+            "fire_event": "fired0",
+            "muzzle_bone": "socket_rightMuzzle",
+            "primary_weapon": true,
+            "show_range": true
+        },
+        {
+            "spec_id": "/pa/units/commanders/base_commander/lc_spawn_tool_weapon.json",
             "aim_bone": "bone_turret",
             "fire_event": "fired0",
             "muzzle_bone": "socket_rightMuzzle",
             "secondary_weapon": true,
-            "show_range": true
+            "show_range": false
         },
         {
             "spec_id": "/pa/units/land/tank_heavy_armor/adv_plow_tool.json",

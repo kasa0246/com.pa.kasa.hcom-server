@@ -1,0 +1,18 @@
+{
+  "ammo_id": "/pa/units/land/landing_capsule/sm_spawn_ammo.json",
+  "base_spec": "/pa/tools/base_artillery_turret/base_artillery_turret.json",
+  "fire_delay": 0,
+  "firing_arc_pitch": 360,
+  "firing_arc_yaw": 360,
+  "max_range": 100,
+  "pitch_range": 3600,
+  "pitch_rate": 3600,
+  "rate_of_fire": 0.01,
+  "ammo_source": "infinite",
+  "auto_attack": false,
+  "manual_fire": true,
+  "only_fire_once": true,
+  "self_destruct":true,
+  "yaw_range": 360,
+  "yaw_rate": 360
+}

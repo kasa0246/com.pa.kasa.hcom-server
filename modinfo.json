@@ -16,9 +16,9 @@
         "titans"
     ],
     "context": "server",
-    "date": "2026-11-24",
+    "date": "2026-11-27",
     "build": "124723",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "dependencies": [
         "com.pa.kasa.hcom-client",
         "com.pa.kasa.hcom-compatibility",
@@ -39,14 +39,11 @@
             "coui://ui/mods/com.pa.kasa.hcom-server/research.js",
             "coui://ui/mods/com.pa.kasa.hcom-server/research_live_game.js",
             "coui://ui/mods/com.pa.kasa.hcom-server/mechanics.js",
-            "coui://ui/mods/com.pa.kasa.hcom-server/spawn_landing_capsule.js",
-            "coui://ui/mods/com.pa.kasa.hcom-server/hcom_hide_sandbox_ui.js",
             "coui://ui/mods/com.pa.kasa.hcom-client/live_game/init.js"
         ],
         "new_game": [
             "coui://ui/mods/com.pa.kasa.hcom-client/new_game.js",
-            "coui://ui/mods/com.pa.kasa.hcom-client/hcom_lobby.js",
-            "coui://ui/mods/com.pa.kasa.hcom-client/hcom_force_sandbox.js"
+            "coui://ui/mods/com.pa.kasa.hcom-client/hcom_lobby.js"
         ],
         "live_game_options_bar": [
             "coui://ui/mods/com.pa.kasa.hcom-client/live_game_options_bar/init.js"
