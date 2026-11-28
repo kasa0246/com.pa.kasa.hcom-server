@@ -33,7 +33,8 @@
             "coui://ui/mods/com.pa.kasa.hcom-server/icon_atlas.js"
         ],
         "live_game_build_bar": [
-            "coui://ui/mods/com.pa.kasa.hcom-server/live_build_bar.js"
+            "coui://ui/mods/com.pa.kasa.hcom-server/live_build_bar.js",
+            "coui://ui/mods/com.pa.kasa.hcom-server/hide_fab_buildbar.js"
         ],
         "live_game": [
             "coui://ui/mods/com.pa.kasa.hcom-server/research.js",

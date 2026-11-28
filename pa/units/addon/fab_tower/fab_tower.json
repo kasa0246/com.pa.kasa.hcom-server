@@ -3,16 +3,23 @@
     "unit_name": "Fabrication Tower",
     "si_name": "fab_tower",
     "display_name": "!LOC:Fabrication Tower",
-    "description": "!LOC:Fabrication Tower - Can assist in construction. More efficient than other fabricators.",
+    "description": "!LOC:Fabrication Tower - Can assist in construction of basic and advanced units. More efficient than other fabricators.",
     "max_health": 1500,
     "build_metal_cost": 1200,
     "atrophy_rate": 7.5,
     "atrophy_cool_down": 15.0,
     "spawn_layers": "WL_AnySurface",
+    "buildable_types": "(Land & Structure & Advanced | FabAdvBuild | FabBuild) & Custom58 | (Mobile & FactoryBuild & Custom58 - Orbital) | ((Custom35 | Custom36) - SelfDestruct) | Custom23 | Custom37 | Custom38 | Custom39 | Custom41 | Custom42 | (Mobile & Orbital & Interplanetary & Nuke) | NukeDefense",
     "area_build_separation": 3,
     "alt_area_build_type": "Sphere",
     "area_max_radius": 100.0,
     "alt_area_build_separation": 3.0,
+        "buildable_projectiles": [
+        "/pa/units/land/nuke_launcher/nuke_launcher_ammo.json",
+        "/pa/units/land/nuke_launcher/nuke_launcher_up_ammo.json",
+        "/pa/units/land/anti_nuke_launcher/anti_nuke_launcher_ammo.json",
+        "/pa/units/land/anti_nuke_launcher/anti_nuke_launcher_up_ammo.json"
+    ],
     "alt_area_build_pattern": [
         [
             0,

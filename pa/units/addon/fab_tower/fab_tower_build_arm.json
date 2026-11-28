@@ -4,7 +4,7 @@
     "pitch_rate": 180,
     "max_range": 120,
     "auto_patrol": true,
-    "can_only_assist_with_buildable_items": false,
+    "can_only_assist_with_buildable_items": true,
     "construction_demand": {
         "energy": 1000,
         "metal": 12

@@ -144,9 +144,9 @@
         },
         {
             "spec_id": "/pa/units/commanders/base_commander/lc_spawn_tool_weapon.json",
-            "aim_bone": "bone_turret",
+            "aim_bone": "bone_root",
             "fire_event": "fired0",
-            "muzzle_bone": "socket_rightMuzzle",
+            "muzzle_bone": "bone_root",
             "secondary_weapon": true,
             "show_range": false
         },
