@@ -1,7 +1,7 @@
 {
   "base_spec": "/pa/units/land/base_bot/base_bot.json",
   "display_name": "Slammer",
-  "description": "!LOC:Advanced Assault Bot - Equipped with 90mm autocannons and small guided torpedos. High RoF. Obliterates light units, struggles vs armored targets. Amphibious. Medium armor.",
+  "description": "!LOC:Advanced Assault Bot - Equipped with automatic grenade launchers and small guided torpedos. High RoF. Obliterates light units, struggles vs armored targets. Amphibious. Medium armor.",
   "max_health": 1000,
   "build_metal_cost": 500,
   "armor_type": "AT_Custom2",

@@ -2,7 +2,7 @@
   "base_spec": "/pa/units/land/base_bot/base_bot.json",
   "display_name": "Slayyer",
   "si_name": "assault_bot_adv",
-  "description": "!LOC:Advanced Assault Bot - Equipped with improved 90mm autocannons and rocket launchers. High RoF. Obliterates light units, struggles vs heavily armored targets. Medium armor.",
+  "description": "!LOC:Advanced Assault Bot - Equipped with improved automatic grenade and rocket launchers. High RoF. Obliterates light units, struggles vs heavily armored targets. Medium armor.",
   "max_health": 1000,
   "build_metal_cost": 500,
   "armor_type": "AT_Custom2",

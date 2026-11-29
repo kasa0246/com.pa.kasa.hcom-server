@@ -3,12 +3,14 @@
     "ammo_id": [
         {
             "layer": "WL_AnyLand",
-            "id": "/pa/units/land/assault_bot_adv/assault_bot_adv_ammo.json"
+            "id": "/pa/units/land/assault_bot/assault_bot_nade_ammo.json"
         }
     ],
-    "rate_of_fire": 2,
+    "rate_of_fire": 4,
     "idle_aim_delay": 1.0,
-    "max_range": 110,
+    "max_firing_velocity": 155,
+    "min_firing_velocity": 145,
+    "max_range": 120,
     "yaw_rate": 360,
     "pitch_rate": 360,
     "yaw_range": 180,
