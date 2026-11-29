@@ -20,9 +20,10 @@
         "/pa/units/land/missile_facility/large_stun_ammo.json",
         "/pa/units/land/missile_facility/precision_strike_ammo.json",
         "/pa/units/land/anti_nuke_launcher/anti_nuke_launcher_ammo.json",
-        "/pa/units/land/anti_nuke_launcher/anti_nuke_launcher_up_ammo.json"
+        "/pa/units/land/anti_nuke_launcher/anti_nuke_launcher_up_ammo.json",
+        "/pa/units/land/orbital_shield/orbital_shield_ammo.json"
     ],
-    "buildable_types": "(Land & Structure & Advanced | FabAdvBuild | FabBuild) & Custom58 | (Mobile & FactoryBuild & Custom58 - Orbital) | ((Custom35 | Custom36) - SelfDestruct) | Custom23 | Custom37 | Custom38 | Custom39 | Custom41 | Custom42 | (Mobile & Orbital & Interplanetary & Nuke) | NukeDefense | (Custom7 & Structure) | Mobile & FactoryBuild & Custom7 | Mobile & Titan & Custom58",
+    "buildable_types": "(Land & Structure & Advanced | FabAdvBuild | FabBuild) & Custom58 | (Mobile & FactoryBuild & Custom58 - Orbital) | ((Custom35 | Custom36) - SelfDestruct) | Custom23 | Custom37 | Custom38 | Custom39 | Custom41 | Custom42 | Custom43 | (Mobile & Orbital & Interplanetary & Nuke) | NukeDefense | (Custom7 & Structure) | Mobile & FactoryBuild & Custom7 | Mobile & Titan & Custom58",
     "alt_area_build_pattern": [
         [
             0,

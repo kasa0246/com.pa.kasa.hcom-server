@@ -142,7 +142,7 @@ Modifications:
 
 ---
 
-### NO. 6 — AUTOFACTORY V2
+### NO. 6 — AUTOFACTORY V2 (removed in 2.2.0)
 
 Original author:
 Ferretmaster

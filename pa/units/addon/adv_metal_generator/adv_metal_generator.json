@@ -2,27 +2,41 @@
     "base_spec": "/pa/units/land/base_structure/base_structure.json",
     "unit_name": "Experimantal Metal Generator",
     "si_name": "adv_metal_generator",
-    "display_name": "!LOC:Experimental Metal Generator",
-    "description": "!LOC:Experimental Metal Generator - Produces metal, but takes much longer than metal extractors to pay for itself.",
+    "display_name": "!LOC:Metal Refinement Facility",
+    "description": "!LOC:Advanced Economy - Consumes metal and energy to produce more metal (at 1/1.67 ratio). Average input at 100% efficiency: 3 metal/s; Output: 8/s.",
     "strategic_icon_priority": 5,
     "max_health": 5000,
-    "build_metal_cost": 5000,
+    "build_metal_cost": 2400,
     "atrophy_rate": 55.0,
     "atrophy_cool_down": 15.0,
     "spawn_layers": "WL_AnyHorizontalGroundOrWaterSurface",
-    "production": {
-        "metal": 20
-    },
-    "consumption": {
-        "energy": 2000
-    },
     "unit_types": [
         "UNITTYPE_Structure",
+        "UNITTYPE_Factory",
         "UNITTYPE_Advanced",
         "UNITTYPE_MetalProduction",
         "UNITTYPE_FabAdvBuild",
         "UNITTYPE_Economy",
-        "UNITTYPE_Custom7"
+        "UNITTYPE_Custom58"
+    ],
+    "buildable_types": "Custom40",
+    "rolloff_dirs": [
+        [
+            0,
+            1,
+            0
+        ],
+        [
+            0,
+            -1,
+            0
+        ]
+    ],
+    "wait_to_rolloff_time": 0,
+    "factory_cooldown_time": 5,
+    "energy_efficiency_requirement": 0.0,
+    "command_caps": [
+        "ORDER_FactoryBuild"
     ],
     "recon": {
         "observer": {
@@ -73,13 +87,13 @@
         }
     ],
     "death_weapon": {
-        "ground_ammo_spec": "/pa/units/addon/adv_metal_generator/adv_metal_generator_boom_ammo.json"
+        "ground_ammo_spec": "/pa/units/land/energy_plant_adv/energy_plant_adv_death_weapon.json"
     },
-    "tools": [
+    "tools": 
+    [   
         {
-            "spec_id": "/pa/units/addon/adv_metal_generator/death_range.json",
-            "aim_bone": "bone_root",
-            "muzzle_bone": "bone_root"
+            "spec_id": "/pa/units/land/energy_plant_adv/energy_plant_adv_build_arm.json",
+            "aim_bone": "bone_root"
         }
     ],
     "events": {

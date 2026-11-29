@@ -27,6 +27,7 @@
   "burn_damage": 200,
   "burn_radius": 15,
   "armor_damage_map": {
-    "AT_Commander": 0.5
+    "AT_Custom3": 0.5,
+    "AT_Commander": 0.25
   }
 }

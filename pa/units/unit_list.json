@@ -7,6 +7,7 @@
         "/pa/units/paeiou/solar_cell/solar_cell.json",
         "/pa/units/land/wind_turbine/wind_turbine.json",
         "/pa/units/addon/fab_tower/fab_tower.json",
+        "/pa/units/addon/adv_metal_generator/refined_metal.json",
         "/pa/units/land/landing_capsule/landing_capsule.json",
         "/pa/units/land/landing_capsule/starting_metal.json",
         "/pa/units/land/landing_capsule/starting_energy.json",

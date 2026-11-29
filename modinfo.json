@@ -16,9 +16,9 @@
         "titans"
     ],
     "context": "server",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "build": "124723",
-    "version": "2.1.1",
+    "version": "2.2.0",
     "dependencies": [
         "com.pa.kasa.hcom-client",
         "com.pa.kasa.hcom-compatibility",
@@ -40,17 +40,11 @@
             "coui://ui/mods/com.pa.kasa.hcom-server/research.js",
             "coui://ui/mods/com.pa.kasa.hcom-server/research_live_game.js",
             "coui://ui/mods/com.pa.kasa.hcom-server/mechanics.js",
-            "coui://ui/mods/com.pa.kasa.hcom-client/live_game/init.js"
+            "coui://ui/mods/com.pa.kasa.hcom-server/hcom_autofactory.js"
         ],
         "new_game": [
             "coui://ui/mods/com.pa.kasa.hcom-client/new_game.js",
             "coui://ui/mods/com.pa.kasa.hcom-client/hcom_lobby.js"
-        ],
-        "live_game_options_bar": [
-            "coui://ui/mods/com.pa.kasa.hcom-client/live_game_options_bar/init.js"
-        ],
-        "live_game_time_bar": [
-            "coui://ui/mods/com.pa.kasa.hcom-client/live_game/AutoFactoryTime.js"
         ],
         "live_game_action_bar": [
             "coui://ui/mods/com.pa.kasa.hcom-client/hcom_armed_factory_fire_orders.js"

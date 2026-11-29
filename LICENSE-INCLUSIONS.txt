@@ -212,6 +212,7 @@ Any additional original materials released under the MIT License must be explici
 
 **Files:**
 - /ui/mods/com.pa.kasa.hcom-server/hcom_armed_factory_fire_orders.js"
+- /ui/mods/com.pa.kasa.hcom-server/hcom_autofactory.js"
 - /ui/mods/com.pa.kasa.hcom-server/hide_fab_buildbar.js"
 - /ui/mods/com.pa.kasa.hcom-server/mechanics.js"
 
