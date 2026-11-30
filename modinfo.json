@@ -16,9 +16,9 @@
         "titans"
     ],
     "context": "server",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "build": "124723",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "dependencies": [
         "com.pa.kasa.hcom-client",
         "com.pa.kasa.hcom-compatibility",

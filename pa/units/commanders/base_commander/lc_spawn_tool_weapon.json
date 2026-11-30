@@ -11,7 +11,7 @@
   "ammo_capacity": 1,
   "ammo_demand": 0,
   "ammo_per_shot": 1,
-  "rate_of_fire": 0.0000001,
+  "rate_of_fire": 0.000001,
   "start_fully_loaded":true,
   "auto_attack": false,
   "manual_fire": true,
