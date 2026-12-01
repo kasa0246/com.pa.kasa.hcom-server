@@ -14,7 +14,7 @@
         "WL_WaterSurface",
         "WL_Air"
     ],
-    "exclude_unit_types": "(Air - (Gunship | Custom10)) | Custom1 | Custom2",
+    "exclude_unit_types": "(Air - (Gunship | Custom10 | Structure)) | Custom1 | Custom2",
     "target_priorities": [
         "(Bot | Vehicle) - Commander"
     ]
