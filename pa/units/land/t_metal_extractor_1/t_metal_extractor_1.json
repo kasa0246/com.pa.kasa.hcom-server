@@ -3,10 +3,10 @@
     "unit_name": "!Experimental Metal Extractor",
     "si_name": "t_metal_extractor_1",
     "display_name": "!LOC:Experimental Metal Extractor",
-    "description": "!LOC:Experimental Economy - Uses energy to extract metal, can only be placed on metal deposits.",
-    "max_health": 500,
-    "build_metal_cost": 500,
-    "atrophy_rate": 10,
+    "description": "!LOC:Experimental Economy - Uses energy to extract metal, can only be placed on metal deposits. Provides 6 metal/s at 100% efficiency. Trades 1k energy for 30 metal.",
+    "max_health": 750,
+    "build_metal_cost": 750,
+    "atrophy_rate": 25,
     "atrophy_cool_down": 15.0,
     "strategic_icon_priority": 3,
     "spawn_layers": "WL_AnyHorizontalGroundOrWaterSurface",
@@ -15,18 +15,15 @@
     ],
     "force_snap_to_feature_orientation": true,
     "area_build_type": "Sphere",
-    "production": {
-        "metal": 8
-    },
-    "consumption": {
-        "energy": 750
-    },
     "unit_types": [
         "UNITTYPE_Custom7",
         "UNITTYPE_Structure",
         "UNITTYPE_Advanced",
         "UNITTYPE_MetalProduction",
         "UNITTYPE_Economy"
+    ],
+    "command_caps": [
+        "ORDER_FireSecondaryWeapon"
     ],
     "recon": {
         "observer": {
@@ -54,20 +51,28 @@
     },
     "model": [
         {
-            "filename": "/pa/units/land/t_metal_extractor_1/a_metal_extractor.papa",
-            "animations": {
-                "idle": "/pa/units/land/t_metal_extractor_1/a_metal_extractor_anim_work.papa"
-            },
-            "animtree": "/pa/units/land/t_metal_extractor_1/a_metal_extractor_anim_tree.json"
+            "filename": "/pa/units/land/t_metal_extractor_1/a_metal_extractor.papa"
         }
     ],
     "replaceable_units": [
         "/pa/units/land/metal_extractor/metal_extractor.json",
         "/pa/units/land/metal_extractor_adv/metal_extractor_adv.json"
     ],
+    "tools": [
+        {
+            "spec_id": "/pa/units/land/t_metal_extractor_1/t_metal_extractor_1_tool_weapon.json",
+            "aim_bone": "bone_root",
+            "secondary_weapon": true,
+            "show_range": false
+        }
+    ],
     "events": {
         "build_complete": {
             "audio_cue": "/SE/Build_Complete/metal"
+        },
+        "fired": {
+            "audio_cue": "",
+            "effect_spec": ""
         },
         "died": {
             "audio_cue": "/SE/Death/Factory",
@@ -79,6 +84,27 @@
             "cue": "/SE/Selection/structure/metal"
         }
     },
+    "fx_offsets": [
+        {
+            "type": "energy",
+            "filename": "/pa/units/land/energy_plant/energy_plant_idle.pfx",
+            "offset": [
+                0,
+                0,
+                5
+            ]
+        },
+        {
+            "type": "energy",
+            "filename": "/pa/units/land/t_metal_extractor_1/jet_exp.pfx",
+            "bone": "bone_puncher",
+            "offset": [
+                0,
+                -8,
+                0
+            ]
+        }
+    ],
     "lamps": [
         {
             "offset": [

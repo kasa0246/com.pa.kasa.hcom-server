@@ -93,7 +93,8 @@
         ["/pa/units/land/energy_plant_adv/energy_plant_adv_base.json", "altFireSelf"],
         ["/pa/units/land/energy_plant_adv/energy_plant_adv_base_2.json", "altFireSelf"],
         ["/pa/units/land/energy_plant_adv/energy_plant_adv_2_base.json", "altFireSelf"],
-        ["/pa/units/land/energy_plant_adv/energy_plant_adv_2_base_2.json", "altFireSelf"]
+        ["/pa/units/land/energy_plant_adv/energy_plant_adv_2_base_2.json", "altFireSelf"],
+        ["/pa/units/land/t_metal_extractor_1/t_metal_extractor_1.json", "altFireSelf"]
     ];
 
    var defenseAutomation = function () {
