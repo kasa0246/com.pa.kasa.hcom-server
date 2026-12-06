@@ -41,7 +41,7 @@
     "transportable": {
         "size": 1
     },
-    "buildable_types": "(Naval & Structure & Advanced | Naval & Factory & Advanced | FabAdvBuild | FabBuild) & Custom58",
+    "buildable_types": "(Naval & Structure & Advanced | Factory & Advanced - (Orbital | Defense) | FabAdvBuild | FabBuild) & Custom58",
     "physics": {
         "shape": "sphere",
         "radius": 6,

@@ -92,6 +92,9 @@ var hcomIcons = [
 	"solar_cell",
 	"wind_turbine",
 	"fab_tower",
-	"landing_capsule"
+	"landing_capsule",
+	"walle",
+	"mad_pumpkin",
+	"small_pumpkin"
 ];
 model.strategicIcons(model.strategicIcons().concat(hcomIcons));

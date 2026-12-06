@@ -19,7 +19,7 @@
             ]
         }
     },
-    "buildable_types": "((Land & Structure & Basic | Factory & Basic | Factory & Advanced & Air | FabBuild) & Custom58) - Sub",
+    "buildable_types": "((Land & Structure & Basic | Factory & Basic | Factory & Advanced - (Orbital | Defense | Economy | Custom7) | FabBuild) & Custom58) - Sub",
     "unit_types": [
         "UNITTYPE_Custom58",
         "UNITTYPE_Custom11",

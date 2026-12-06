@@ -1,7 +1,7 @@
 {
     "base_spec": "/pa/units/land/base_vehicle/base_vehicle.json",
     "display_name": "Spinner",
-    "description": "!LOC:Basic Mobile AA and ASh Missile Launcher Vehicle - Medium range. High damage. Can store up to 6 missiles. Ammo replenishes slowly. Cannot target drones. Attacks air and Requires spotter. Expensive.",
+    "description": "!LOC:Basic Mobile AA and ASh Missile Launcher Vehicle - Medium range. High damage. Can store up to 6 missiles. Ammo replenishes slowly. Cannot target drones. Attacks air and sea targets. Requires spotter. Expensive.",
     "max_health": 250,
     "build_metal_cost": 850,
     "attachable": {

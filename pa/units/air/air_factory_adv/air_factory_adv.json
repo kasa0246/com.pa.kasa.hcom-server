@@ -4,7 +4,7 @@
     "display_name": "!LOC:Advanced Air Factory",
     "description": "!LOC:Advanced Manufacturing - Builds basic and advanced air units.",
     "max_health": 25000,
-    "build_metal_cost": 5600,
+    "build_metal_cost": 6400,
     "armor_type": "AT_Custom2",
     "atrophy_rate": 80.0,
     "atrophy_cool_down": 15.0,

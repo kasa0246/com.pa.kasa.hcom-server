@@ -1,7 +1,7 @@
 {
     "base_spec": "/pa/units/land/base_bot/base_bot.json",
     "display_name": "Mend",
-    "description": "!LOC:Advanced Combat Fabricator - Repairs much faster and auto-reclaims wreckage. Can build teleporters and defences in addition to mines. Destroys enemy minefields. Armed with 90mm gun.",
+    "description": "!LOC:Advanced Combat Fabricator - Repairs much faster and auto-reclaims wreckage. Can build advanced mines and defenses. Armed with 90mm gun.",
     "max_health": 500,
     "spawn_layers": "WL_LandHorizontal",
     "build_metal_cost": 1000,

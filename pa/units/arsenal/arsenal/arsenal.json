@@ -94,7 +94,7 @@
     ]
   ],
   "selection_icon": {
-    "diameter": 20.0
+    "diameter": 34.0
   },
   "tools": [
     {
@@ -110,7 +110,8 @@
     "UNITTYPE_Advanced",
     "UNITTYPE_FabAdvBuild",
     "UNITTYPE_Important",
-    "UNITTYPE_Custom58"
+    "UNITTYPE_Custom58",
+    "UNITTYPE_Custom7"
   ],
   "wait_to_rolloff_time": 0
 }

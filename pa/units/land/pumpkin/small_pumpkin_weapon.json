@@ -1,0 +1,21 @@
+{
+  "ammo_id": "/pa/units/land/pumpkin/small_pumpkin_ammo.json",
+  "auto_attack": false,
+  "manual_fire": true,
+  "base_spec": "/pa/tools/base_missile_tactical_turret/base_missile_tactical_turret.json",
+  "only_fire_once": true,
+  "self_destruct": true,
+  "start_fully_charged": false,
+  "ammo_capacity": 180,
+  "ammo_demand": 1,
+  "ammo_per_shot": 180,
+  "ammo_source": "time",
+  "firing_arc_pitch": 360,
+  "firing_arc_yaw": 360,
+  "max_range": 2000,
+  "pitch_range": 360,
+  "pitch_rate": 3600,
+  "rate_of_fire": 1,
+  "yaw_range": 360,
+  "yaw_rate": 3600
+}

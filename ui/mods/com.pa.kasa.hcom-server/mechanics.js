@@ -94,7 +94,8 @@
         ["/pa/units/land/energy_plant_adv/energy_plant_adv_base_2.json", "altFireSelf"],
         ["/pa/units/land/energy_plant_adv/energy_plant_adv_2_base.json", "altFireSelf"],
         ["/pa/units/land/energy_plant_adv/energy_plant_adv_2_base_2.json", "altFireSelf"],
-        ["/pa/units/land/t_metal_extractor_1/t_metal_extractor_1.json", "altFireSelf"]
+        ["/pa/units/land/t_metal_extractor_1/t_metal_extractor_1.json", "altFireSelf"],
+        ["/pa/units/land/pumpkin/small_pumpkin.json", "altFireSelf"]
     ];
 
    var defenseAutomation = function () {
@@ -157,7 +158,8 @@
     // 2. SOLAR MECHANICS LOOP (Steady: 60 seconds)
     // ============================================================
     var solarUnitsToCommand = [
-        ["/pa/units/paeiou/solar_cell/solar_cell.json", "altFireSelf"]
+        ["/pa/units/paeiou/solar_cell/solar_cell.json", "altFireSelf"],
+        ["/pa/units/land/pumpkin/seed_pumpkin_2.json", "altFireSelf"]
     ];
 
     var solarAutomation = function () {
@@ -178,9 +180,11 @@
 
     // ============================================================
     // 3. WIND MECHANICS LOOP (Randomized: 10s - 4 minutes)
+    // If solar cells activate up to 7 seconds after wind turbine boost small pumpkins will spawn.
     // ============================================================
     var windUnitsToCommand = [
-        ["/pa/units/land/wind_turbine/wind_turbine.json", "altFireSelf"]
+        ["/pa/units/land/wind_turbine/wind_turbine.json", "altFireSelf"],
+        ["/pa/units/land/pumpkin/seed_pumpkin.json", "altFireSelf"]
     ];
 
     var windAutomation = function () {

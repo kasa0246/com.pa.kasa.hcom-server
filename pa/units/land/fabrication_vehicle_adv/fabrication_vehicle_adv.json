@@ -3,7 +3,7 @@
   "unit_name": "Fabrication Vehicle",
   "display_name": "!LOC:Fabrication Vehicle",
   "si_name": "fabrication_vehicle",
-  "description": "!LOC:Advanced Fabricator - Builds basic and advanced structures.",
+  "description": "!LOC:Basic Fabricator - Builds basic structures.",
   "max_health": 250,
   "build_metal_cost": 200,
   "attachable": {
@@ -20,7 +20,7 @@
       ]
     }
   },
-  "buildable_types": "(Land & Structure & Basic | Factory & Basic | Factory & Land & Tank & Advanced | FabBuild) & Custom58",
+  "buildable_types": "(Land & Structure & Basic | Factory & Basic | Factory & Advanced - (Orbital | Defense | Economy | Custom7) | FabBuild) & Custom58",
   "unit_types": [
     "UNITTYPE_Custom58",
     "UNITTYPE_Fabber",

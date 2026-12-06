@@ -1,0 +1,146 @@
+{
+    "display_name": "Small Pumpkin",
+    "description": "It's adorable. And very ferocious.",
+    "si_name": "small_pumpkin",
+    "strategic_icon_priority": 4,
+    "max_health": 500,
+    "passive_health_regen": -8,
+    "build_metal_cost": 500,
+    "armor_type": "AT_Naval",
+    "wreckage_health_frac": 0.0,
+    "show_in_orbital_layer": true,
+    "unit_types": [
+        "UNITTYPE_Custom58",
+        "UNITTYPE_Mobile",
+        "UNITTYPE_Offense",
+        "UNITTYPE_Land"
+    ],
+    "command_caps": [
+        "ORDER_Attack",
+        "ORDER_FireSecondaryWeapon"
+    ],
+    "transportable": {
+        "size": 1
+    },
+    "navigation": {
+        "type": "land-small",
+        "acceleration": 60,
+        "brake": -1,
+        "move_speed": 0,
+        "turn_speed": 5,
+        "turn_in_place": true,
+        "park_stamp": {
+            "shape": "sphere",
+            "cost": 20,
+            "type_data": [
+                {
+                    "move_type": "land-small",
+                    "stamp_type": "simple"
+                }
+            ]
+        }
+    },
+    "physics": {
+        "radius": 4.5,
+        "sync_radius_to_extents": true,
+        "air_friction": 1
+    },
+    "recon": {
+        "observer": {
+            "items": [
+                {
+                    "layer": "surface_and_air",
+                    "channel": "sight",
+                    "shape": "capsule",
+                    "radius": 75
+                },
+                {
+                    "layer": "underwater",
+                    "channel": "sight",
+                    "shape": "capsule",
+                    "radius": 0
+                }
+            ]
+        }
+    },
+    "teleportable": {},
+    "tools": [
+        {
+            "spec_id": "/pa/units/land/energy_plant/energy_tool_weapon_dummy.json",
+            "aim_bone": "bone_root",
+            "show_range": false
+        },
+        {
+            "aim_bone": "bone_root",
+            "muzzle_bone": "bone_root",
+            "spec_id": "/pa/units/land/pumpkin/small_pumpkin_weapon.json",
+            "fire_event": "fired0",
+            "secondary_weapon": true,
+            "show_range": false
+        }
+    ],
+    "selection_icon": {
+        "diameter": 9
+    },
+    "mesh_bounds": [
+        5,
+        5,
+        6
+    ],
+    "model": {
+        "filename": "/pa/units/land/pumpkin/quad_pumpkin_small.papa",
+        "animations": {
+            "run": "/pa/units/land/bot_tactical_missile/bot_tactical_missile_anim_run.papa",
+            "idle": "/pa/units/land/bot_tactical_missile/bot_tactical_missile_anim_idle.papa"
+        },
+        "animtree": "/pa/anim/anim_trees/bot_tactical_missile_anim_tree.json",
+        "walk_speed": 1.0
+    },
+    "events": {
+        "died": {
+            "audio_cue": "/SE/Impacts/unit_cannon_unit_impact",
+            "effect_spec": "/pa/units/air/unit_shell/unit_shell_deploy.pfx"
+        }
+    },
+    "audio": {
+        "loops": {
+            "build": {
+                "cue": "/SE/Construction/Commander_contruction_beam_loop",
+                "flag": "build_target_changed",
+                "should_start_func": "has_build_target",
+                "should_stop_func": "no_build_target"
+            }
+        }
+    },
+    "attachable": {
+        "offsets": {
+            "root": [
+                0,
+                0,
+                0
+            ],
+            "head": [
+                0,
+                0.4,
+                6
+            ]
+        }
+    },
+    "lamps": [
+        {
+            "offset": [
+                0,
+                -1,
+                2
+            ],
+            "radius": 8.0,
+            "color": [
+                1.0,
+                0.8,
+                0.0
+            ],
+            "intensity": 5.0,
+            "bone": "bone_spine"
+        }
+    ]
+}

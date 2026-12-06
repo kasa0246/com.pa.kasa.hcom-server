@@ -4,7 +4,7 @@
     "display_name": "!LOC:Air Factory",
     "description": "!LOC:Basic Manufacturing - Builds basic air units.",
     "max_health": 5000,
-    "build_metal_cost": 400,
+    "build_metal_cost": 800,
     "armor_type": "AT_Custom2",
     "atrophy_rate": 12.0,
     "atrophy_cool_down": 15.0,

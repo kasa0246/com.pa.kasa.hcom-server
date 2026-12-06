@@ -7,7 +7,7 @@
   "max_health": 1000,
   "build_metal_cost": 2000,
   "armor_type": "AT_Custom2",
-  "buildable_types": "(Structure & Land & Advanced - Factory | Factory & Land & Tank & Advanced | FabAdvBuild | FabBuild) & Custom58",
+  "buildable_types": "(Structure & Land & Advanced - Factory | Factory & Advanced - (Orbital | Defense | Economy | Custom7) | FabAdvBuild | FabBuild) & Custom58",
   "attachable": {
     "offsets": {
       "root": [

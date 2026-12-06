@@ -2,7 +2,7 @@
     "base_spec": "/pa/units/land/base_structure/base_structure.json",
     "display_name": "Archer",
     "si_name": "aa_defense_long",
-    "description": "!LOC:Advanced AA/ASh Missile Launcher - Armed with long range missiles. Heavy damage. Vertical launch. Slow reload. Attacks air and watersurface targets. Cannot target copters, drones or small boats. Might attempt to intercept ballistic missiles at low altitudes (reduced range and RoF - it takes longer to accuire ballistic targets). ALT FIRE then BOX SELECT to upgrade.",
+    "description": "!LOC:Advanced AA/ASh Missile Launcher - Armed with long range missiles. Heavy damage. Vertical launch. Slow reload. Attacks air and watersurface targets. Cannot target copters, drones or small boats. Might attempt to intercept ballistic missiles at low altitudes (reduced range and RoF - it takes longer to accuire ballistic targets).",
     "max_health": 1500,
     "build_metal_cost": 2500,
     "atrophy_rate": 25,

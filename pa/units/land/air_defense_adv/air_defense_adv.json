@@ -1,7 +1,7 @@
 {
   "base_spec": "/pa/units/land/base_structure/base_structure.json",
   "display_name": "Flak Cannon",
-  "description": "!LOC:Twin 88mm Anti-Air Gun - Attacks all air units. Short range. Light splash over wide area. Poor RoF. Heavily reduced damage vs high altitude aircraft. Requires spotter. ALT FIRE then BOX SELECT to upgrade.",
+  "description": "!LOC:Twin 88mm Anti-Air Gun - Attacks all air units. Short range. Light splash over wide area. Poor RoF. Heavily reduced damage vs high altitude aircraft.",
   "max_health": 1000,
   "build_metal_cost": 350,
   "armor_type": "AT_Custom2",

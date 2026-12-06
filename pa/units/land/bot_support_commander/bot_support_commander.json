@@ -6,7 +6,7 @@
   "max_health": 1500,
   "build_metal_cost": 4500,
   "armor_type": "AT_Commander",
-  "buildable_types": "(Land & Structure & Advanced - Factory | Factory & Advanced & Bot & Land | FabAdvBuild | FabBuild) & Custom58 | (Custom7 & Structure) | CombatFabAdvBuild & Land",
+  "buildable_types": "(Land & Structure & Advanced - Factory | Factory & Advanced - (Orbital | Defense) | FabAdvBuild | FabBuild) & Custom58 | (Custom7 & Structure) | CombatFabAdvBuild & Land",
   "show_in_orbital_layer": true,
   "wreckage_health_frac": 0.5,
   "attachable": {

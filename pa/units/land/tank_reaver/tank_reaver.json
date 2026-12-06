@@ -5,7 +5,7 @@
       "strategic_icon_priority": 1,
       "max_health": 7500,
       "build_metal_cost": 5000,
-      "buildable_types": "(Land & Structure & Advanced - Factory| Factory & Advanced & Tank & Land | FabAdvBuild | FabBuild) & Custom58 | (Custom7 & Structure) | CombatFabAdvBuild & Land",
+      "buildable_types": "(Land & Structure & Advanced - Factory | Factory & Advanced - (Orbital | Defense) | FabAdvBuild | FabBuild) & Custom58 | (Custom7 & Structure) | CombatFabAdvBuild & Land",
       "show_in_orbital_layer": true,
       "armor_type": "AT_Commander",
       "unit_types": [

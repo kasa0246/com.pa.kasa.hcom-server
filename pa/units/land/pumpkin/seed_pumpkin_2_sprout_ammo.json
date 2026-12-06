@@ -1,0 +1,39 @@
+{
+    "ammo_type": "AMMO_Projectile",
+    "spawn_layers": "WL_Air",
+    "damage": 0,
+    "splash_damage": 0,
+    "splash_radius": 0,
+    "cruise_height": 80,
+    "full_damage_splash_radius": 0,
+    "initial_velocity": 10.0,
+    "max_velocity": 10.0,
+    "turn_rate": 10.0,
+    "lifetime": 1.0,
+    "spawn_unit_on_death": "/pa/units/land/pumpkin/small_pumpkin.json",
+    "spawn_unit_on_death_with_velocity": false,
+    "physics": {
+        "radius": 1,
+        "gravity_scalar": 5,
+        "ignore_gravity": true,
+        "allow_underground": true
+    },
+    "recon": {
+        "observable": {
+            "ignore_radar": true
+        }
+    },
+    "flight_type": "Staged",
+    "stages": [
+        {
+            "ignores_gravity": true,
+            "ignores_LOS": true,
+            "stage_duration": 200,
+            "stage_turn_rate": 0,
+            "rotates_to_velocity": true
+        },
+        {
+            "die_here": true
+        }
+    ]
+}

@@ -1,0 +1,195 @@
+{
+    "strategic_icon_priority": 3,
+    "max_health": 5000,
+    "build_metal_cost": 1000,
+    "show_in_orbital_layer": true,
+    "armor_type": "AT_Custom1",
+    "unit_types": [
+        "UNITTYPE_Custom58",
+        "UNITTYPE_Mobile",
+        "UNITTYPE_Offense",
+        "UNITTYPE_Land"
+    ],
+    "command_caps": [
+        "ORDER_Move",
+        "ORDER_Patrol",
+        "ORDER_Attack",
+        "ORDER_Assist",
+        "ORDER_Use"
+    ],
+    "transportable": {
+        "size": 9
+    },
+    "navigation": {
+        "type": "land-small",
+        "acceleration": 60,
+        "brake": -1,
+        "move_speed": 12,
+        "turn_speed": 90,
+        "turn_in_place": false,
+        "park_stamp": {
+            "shape": "sphere",
+            "cost": 20,
+            "type_data": [
+                {
+                    "move_type": "land-small",
+                    "stamp_type": "simple"
+                },
+                {
+                    "move_type": "amphibious",
+                    "stamp_type": "simple"
+                }
+            ]
+        }
+    },
+    "physics": {
+        "radius": 9,
+        "sync_radius_to_extents": true
+    },
+    "recon": {
+        "observer": {
+            "items": [
+                {
+                    "layer": "surface_and_air",
+                    "channel": "sight",
+                    "shape": "capsule",
+                    "radius": 150
+                },
+                {
+                    "layer": "underwater",
+                    "channel": "sight",
+                    "shape": "capsule",
+                    "radius": 150
+                },
+                {
+                    "layer": "mine",
+                    "channel": "sight",
+                    "shape": "capsule",
+                    "radius": 150
+                }
+            ]
+        }
+    },
+    "teleportable": {},
+    "tools": [
+        {
+            "spec_id": "/pa/units/land/pumpkin/mad_pumpkin_weapon.json",
+            "aim_bone": "bone_turret",
+            "muzzle_bone": "bone_turret",
+            "fire_event": "fired0"
+        },
+        {
+            "spec_id": "/pa/units/land/pumpkin/mad_pumpkin_regen_tool.json",
+            "aim_bone": "bone_turret",
+            "muzzle_bone": "bone_turret",
+            "fire_event": "fired1"
+        }
+    ],
+    "selection_icon": {
+        "diameter": 18
+    },
+    "mesh_bounds": [
+        10,
+        10,
+        12
+    ],
+    "spawn_unit_on_death": "/pa/units/land/seed_pumpkin/seed_pumpkin.json",
+    "model": {
+        "filename": "/pa/units/commanders/quad_pumpkin/quad_pumpkin.papa",
+        "animations": {
+            "walk": "/pa/units/commanders/quad_base/quad_base_anim_walk.papa",
+            "idle": "/pa/units/commanders/quad_base/quad_base_anim_idle.papa",
+            "walk_stop": "/pa/units/commanders/quad_base/quad_base_anim_walkStop.papa",
+            "aim_up": "/pa/units/commanders/quad_base/quad_base_anim_aimUp.papa",
+            "aim_down": "/pa/units/commanders/quad_base/quad_base_anim_aimDown.papa"
+        },
+        "animtree": "/pa/anim/anim_trees/commander_quad_anim_tree.json",
+        "walk_speed": 5.0
+    },
+    "events": {
+        "died": {
+            "audio_cue": "/SE/Impacts/unit_cannon_unit_impact",
+            "effect_spec": "/pa/effects/specs/default_building_explosion_large.pfx",
+            "effect_scale": 0.5
+        },
+        "fired0": {
+            "audio_cue": "/SE/Weapons/veh/tank_flame",
+            "effect_spec": "/pa/units/addon/demi_titan_bot/demi_titan_bot_muzzle_flame.pfx bone_spine"
+        },
+        "fired1": {
+            "audio_cue": "",
+            "effect_spec": ""
+        }
+    },
+    "audio": {
+        "loops": {
+            "build": {
+                "cue": "/SE/Construction/Commander_contruction_beam_loop",
+                "flag": "build_target_changed",
+                "should_start_func": "has_build_target",
+                "should_stop_func": "no_build_target"
+            }
+        }
+    },
+    "display_name": "Mad Pumpkin",
+    "description": "GET OUT OF MY POT!!!",
+    "si_name": "mad_pumpkin",
+    "attachable": {
+        "offsets": {
+            "root": [
+                0,
+                0,
+                0
+            ],
+            "head": [
+                0,
+                0.8,
+                12
+            ]
+        }
+    },
+    "headlights": [
+        {
+            "gobo": "/pa/effects/textures/gobo/spotlight_gobo.papa",
+            "offset": [
+                0.6,
+                -1.5,
+                4.2
+            ],
+            "orientation": [
+                0.0,
+                45.0,
+                0.0
+            ],
+            "near_width": 5.0,
+            "near_height": 5.0,
+            "near_distance": 3.0,
+            "far_distance": 30.0,
+            "color": [
+                1.0,
+                0.9,
+                0.0
+            ],
+            "intensity": 6.0,
+            "bone": "bone_spine",
+            "shadow_resolution": 128
+        }
+    ],
+    "lamps": [
+        {
+            "offset": [
+                0.0,
+                -2.0,
+                4.0
+            ],
+            "radius": 8.0,
+            "color": [
+                1.0,
+                0.8,
+                0.0
+            ],
+            "intensity": 5.0,
+            "bone": "bone_spine"
+        }
+    ]
+}
